@@ -1,2 +1,1 @@
-rfVAi
-minha-lojinha
+HikmetAnilCv
