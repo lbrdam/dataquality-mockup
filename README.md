@@ -1,1 +1,2 @@
 rfVAi
+minha-lojinha
