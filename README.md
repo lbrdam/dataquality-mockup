@@ -1,2 +1,1 @@
-It is fun talking to you!
-:heart_eyes:
+Pleased to meet you!
