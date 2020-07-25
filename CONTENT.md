@@ -1,1 +1,2 @@
 MTR
+PALLOF-weekly
