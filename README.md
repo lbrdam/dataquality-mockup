@@ -1,3 +1,1 @@
-7176khLHfLt
--gihubio2
-PYTHON_AUTO_Testing_course
+2028-12-09
