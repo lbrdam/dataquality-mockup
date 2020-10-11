@@ -1,1 +1,1 @@
-mapeye
+perl-Net-Jabber
