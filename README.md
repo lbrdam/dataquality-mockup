@@ -1,1 +1,1 @@
-Icosahedra
+problemCOLLATZA
