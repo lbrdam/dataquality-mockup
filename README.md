@@ -1,4 +1,1 @@
-Nice meeting you!
-:smiling_imp:
-:smiley:
-:wink:
+Nice to hear from you!
