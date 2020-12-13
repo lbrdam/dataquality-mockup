@@ -1,2 +1,1 @@
-cursohtml
-:laughing:
+Have a nice day!
