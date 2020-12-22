@@ -1,1 +1,1 @@
-Have a nice day!
+FLUTTER_BASE_PROJECT
