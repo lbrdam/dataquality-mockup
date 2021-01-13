@@ -1,1 +1,2 @@
 super-mobile-menu
+:collision:
