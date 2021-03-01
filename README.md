@@ -1,2 +1,1 @@
-vOnZp9lZ
-:left_speech_bubble:
+I had a great time.
