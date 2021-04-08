@@ -1,3 +1,1 @@
-cqu-os-lab
-It is fun talking to you.
-Happy to meet you.
+Nice to hear from you.
