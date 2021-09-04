@@ -1,2 +1,1 @@
-AuroraCL
-TAyga
+open_cl
