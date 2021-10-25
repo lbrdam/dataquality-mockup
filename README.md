@@ -1,2 +1,1 @@
-I’ve enjoyed meeting you!
-demo-app3
+Nice meeting you!
