@@ -1,1 +1,2 @@
 cARP5FP
+strcompress
