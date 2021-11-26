@@ -1,2 +1,3 @@
 vueboilerplate-vueboilerplate
 :scream:
+:thinking:
