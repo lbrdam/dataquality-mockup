@@ -1,3 +1,0 @@
-vueboilerplate-vueboilerplate
-:scream:
-:thinking:
