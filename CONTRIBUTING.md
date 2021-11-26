@@ -1,3 +1,1 @@
-2021-07-01
-wPCOMPONENTs
-:scream:
+mit6.002coursecode
