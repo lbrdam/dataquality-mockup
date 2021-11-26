@@ -1,1 +1,1 @@
-YKrKlNCwg
+vueboilerplate-vueboilerplate
