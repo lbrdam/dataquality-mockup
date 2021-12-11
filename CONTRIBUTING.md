@@ -1,3 +1,1 @@
-mit6.002coursecode
-:scream_cat:
-It’s lovely to meet you.
+I can’t wait to catch up with you again.
