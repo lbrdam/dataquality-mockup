@@ -1,1 +1,1 @@
-29W
+strcompress
