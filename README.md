@@ -1,2 +1,1 @@
-It was nice to have met you.
-:see_no_evil:
+It’s great connecting with you.
