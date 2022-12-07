@@ -1,2 +1,1 @@
-It is fun talking to you!
-I had a great meeting.
+ROOPA_PYTHON_SPHINX_DOCS
