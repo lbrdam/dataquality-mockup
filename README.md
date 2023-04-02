@@ -1,1 +1,1 @@
-cherySdk
+ARRAY-REDUce-example
