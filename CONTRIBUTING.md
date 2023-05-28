@@ -1,1 +1,1 @@
-COMP1006-LESSON1-W2020
+It was lovely meeting you.
