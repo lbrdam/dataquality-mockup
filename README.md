@@ -1,2 +1,1 @@
-It was nice to have met you!
-:love_letter:
+Nice to hear from you!
