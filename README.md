@@ -1,1 +1,1 @@
-Thanks for getting in touch!
+It was nice talking to you.
