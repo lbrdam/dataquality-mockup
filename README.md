@@ -1,2 +1,1 @@
-singerTacuri
--MMP-Android
+CXtNr5vqGzq
