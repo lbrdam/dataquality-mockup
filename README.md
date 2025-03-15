@@ -1,2 +1,0 @@
-ricke
-:heart_decoration:
