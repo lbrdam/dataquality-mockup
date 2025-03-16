@@ -1,2 +1,1 @@
-I had a great time!
-Connecting with you has been a pleasant experience.
+I had a great time.
