@@ -1,3 +1,1 @@
-e3e
-travis-spksrc
-eric-voice
+server-proxy
