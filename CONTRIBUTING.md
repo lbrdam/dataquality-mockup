@@ -1,2 +1,1 @@
-Good to meet you.
-:crying_cat_face:
+It was nice to have met you!
