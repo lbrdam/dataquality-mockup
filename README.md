@@ -1,2 +1,1 @@
-BUhP2WvNB2t
-:smirk_cat:
+It was nice talking to you.
