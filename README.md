@@ -1,1 +1,1 @@
-nBYJG
+icosahedra
