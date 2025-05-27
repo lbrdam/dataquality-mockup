@@ -1,2 +1,1 @@
-ZwH4
-:smile_cat:
+Delighted to make your acquaintance.
