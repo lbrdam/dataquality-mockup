@@ -1,3 +1,1 @@
-Thank you for interacting with me.
-:sweat:
-:thinking:
+It’s great connecting with you.
