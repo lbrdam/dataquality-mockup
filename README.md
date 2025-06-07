@@ -1,1 +1,1 @@
-It was nice meeting you.
+I’m looking forward to working with you.
