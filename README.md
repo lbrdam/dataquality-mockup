@@ -1,2 +1,1 @@
-It’s lovely to meet you.
-:weary:
+6uPf09
