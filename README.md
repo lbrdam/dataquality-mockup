@@ -1,2 +1,1 @@
-It’s lovely to meet you.
-js-animation-scenejs
+2018-09-25
