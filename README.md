@@ -1,2 +1,1 @@
-jolekastudio
-cuhackit-angular-bootstrap
+libmapper-bridge
