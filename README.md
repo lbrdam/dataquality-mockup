@@ -1,3 +1,1 @@
-libmapper-bridge
-adminlte3-netcore
-Nice to hear from you.
+It was nice talking to you!
