@@ -1,2 +1,0 @@
-pdbly
-aurorawallet-core
