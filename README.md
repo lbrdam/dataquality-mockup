@@ -1,2 +1,1 @@
-vserial
-Looking forward to working with you.
+It’s great connecting with you.
