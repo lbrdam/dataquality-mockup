@@ -1,2 +1,1 @@
-abb-test-front
-slack-to-discord
+ANGULAR-APP-GENERIC-FORUM
