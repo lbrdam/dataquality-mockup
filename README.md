@@ -1,2 +1,1 @@
-aadtiyao1
-angular-material-design
+-blog.mspring.org
