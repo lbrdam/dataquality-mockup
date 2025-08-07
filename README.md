@@ -1,2 +1,1 @@
-It’s lovely to meet you.
-strapi-middLEWARE-HEAD
+I’m pleased to be able to interact with you.
