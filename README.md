@@ -1,1 +1,1 @@
-TF_hESC
+device_pantech_ef44
