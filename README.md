@@ -1,4 +1,1 @@
-VRjKEGCFtso
-:slightly_smiling_face:
-Have a nice day!
-:green_heart:
+It’s a pleasure to meet you.
